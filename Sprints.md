@@ -1,0 +1,34 @@
+# Sprints
+## Sprint 0 
+### Fechas
+Inicio: 6 diciembre (luego receso) - Fin: 29 Diciembre
+### Requerimientos
+- En GitHub dentro de PROJECT Crear/Actualizar la descripción y el tablero Kanban con el product Backlog - TO-DO In progress y Done.
+- Tener en sección ISSUES dar de alta todas las Historias de Usuarios (US) con nomenclatura #US01 #TK01 y asignarlas a un SPRINT (Milestones).
+- Crear la landing Page y subirla al repo grupal, con GIT , en una rama por desarrollador para que cada uno tenga una copia. 
+- Pueden activar en GitHub la opción discussion para reflejar avances individuales.
+### Sprint review
+Definimos la estructura del proyecto de Github, la lista de User Stories y sus definiciones, definimos el diseño de la landing page y desarrollamos la misma. Trabajamos en ramas y nos organizamos correctamente para evitar conflictos al estar trabajando principalmente en un único archivo. Realizamos eventos virtuales 2 veces por semana para realizar todas las tareas y, debido a esto, no vimos la necesidad de activar las discussions en Github.
+
+## Sprint 1 
+### Fechas
+Inicio: 10 enero - Fin: 19 enero
+### Requerimientos
+Maquetado de frontend con los módulos para las secciones
+- Página de inicio
+- Registro de usuario
+- Login de usuario
+- Tablero de control o Dashboard
+### Sprint review
+Migramos el desarrollo estático de la landing page a un proyecto de Angular, además de crear el sistema de routing de la aplicación y crear las demás páginas planificadas para este sprint. Mantuvimos la metodología de los eventos virtuales 2 veces por semana, pero empezamos a notar un decrecimiento en la asistencia y en la cantidad de participantes activos, lo cual a su vez implicó que no pudimos llegar a completar todo el sprint en la fecha planificada, sino una semana después.
+
+## Sprint 2 
+### Fechas
+Inicio: 20 enero - Fin: 20 febrero
+### Requerimientos
+Requerimientos
+Incremento al producto, definición del backend
+- Registro de usuario
+- Login de usuario
+- Tablero de control o Dashboard con módulos planteados
+- Los formularios deberán tener estilos semánticos que provee Bootstrap y validaciones en TypeScript. Ejemplo: campos requeridos, formato de datos (mail, longitud cadena, numérico). Emplear los input type adecuados en cada campo. NOTA: la entrega se realiza en el repo grupal en la rama main.
