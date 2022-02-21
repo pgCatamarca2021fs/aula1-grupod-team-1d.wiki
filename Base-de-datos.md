@@ -7,4 +7,4 @@
 
 ## Archivo DE SQL SERVER
 
-![Archivo SQL](https://github.com/pgCatamarca2021fs/aula1-grupod-team-1d/blob/main/Base%20de%20Datos/cryptomarca.sql)
+[Archivo SQL](https://github.com/pgCatamarca2021fs/aula1-grupod-team-1d/blob/main/Base%20de%20Datos/cryptomarca.sql)
