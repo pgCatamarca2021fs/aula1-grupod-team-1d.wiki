@@ -34,3 +34,12 @@ Incremento al producto, definición del backend
 - Los formularios deberán tener estilos semánticos que provee Bootstrap y validaciones en TypeScript. Ejemplo: campos requeridos, formato de datos (mail, longitud cadena, numérico). Emplear los input type adecuados en cada campo. NOTA: la entrega se realiza en el repo grupal en la rama main.
 ### Sprint review
 Realizamos las validaciones de los formularios de login, registro y de contacto, además de definir la base de datos que usaremos a lo largo del proyecto. Nos resultó complejo realizar la definición del Diagrama de Entidad Relación, pero finalmente llegamos a un modelo que nos pareció correcto. Durante este sprint resultó más complicado mantener la metodología de los eventos virtuales 2 veces por semana, pero eso no impidió llegar a tiempo con el sprint, pudiendo terminarlo en tiempo y forma.
+
+## Sprint 3 
+### Fechas
+Inicio: 21 febrero - Fin: 14 marzo
+### Requerimientos
+Incremento al producto (front + back integrado)
+- Validaciones con Angular
+- Tablero de control (Dashboard) funcional
+- Token (opcional)
