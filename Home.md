@@ -2,7 +2,6 @@
 ## Integrantes activos:
 - BERGESIO MORENO María Florencia
 - DI GIORGIO Diego Fabián
-- GIORDANO Pablo David
 - VELASCO CARRIZO, Guillermo Alejandro
 
 ## Links de visualizacion:
