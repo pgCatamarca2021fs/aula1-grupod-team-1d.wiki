@@ -43,3 +43,13 @@ Incremento al producto (front + back integrado)
 - Validaciones con Angular
 - Tablero de control (Dashboard) funcional
 - Token (opcional)
+
+### Sprint review
+En este Sprint completamos la vinculación entre el Frontend y el Backend haciendo funcional el registro de usuarios.
+Se realizaron las correcciones necesarias para el correcto funcionamiento del modulo de compra/venta/transferencia y su conexión con el servidor.
+Se estableció la creación de un token que permite validar que los usuarios han realizado un login exitoso, y se agregaron los Guards para proteger las ruta del Dashboard para que solo los usuarios logueados puedan verla.
+Se personalizaron los mensajes de respuesta del Backend en el controlador de registro de usuarios para mostrar un mensaje de error según el caso que se trate.
+Se corrigió el listado de últimos movimientos para mostrar información adecuada a cada columna, en vez de solo mostrar el dato puro almacenado en la base de datos.
+Se agrego una clase configApp que permite cambiar las direcciones para que solamente cambiando allí pueda utilizarse en producción o en desarrollo.
+Se agrego un mensaje de mensaje enviado cuando se completa y envía el formulario de contacto.
+Durante el transcurso del Sprint perdimos otro integrante del equipo lo que trajo complicaciones tanto de redistribución de tareas como de organización del tiempo para completar todos los requerimientos del mismo.
